@@ -1,0 +1,28 @@
+{
+  "name": "bachgia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sw.js",
+  "scripts": {
+    "build:android": "npm run build && npx cap sync android && cd android && ./gradlew assembleDebug",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html manifest.webmanifest sw.js icon-192.png icon-512.png icon-header.png dist/",
+    "test": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vinhmomam/BachGia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vinhmomam/BachGia/issues"
+  },
+  "homepage": "https://github.com/vinhmomam/BachGia#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "com.vinhmomam.rongbien",
+  "appName": "Sản Lượng Cuộn Rong Biển",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
